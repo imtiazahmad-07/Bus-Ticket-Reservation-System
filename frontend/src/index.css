@@ -1578,4 +1578,559 @@ img {
   .amenities-list {
     grid-template-columns: 1fr;
   }
+}/* =========================
+   Booking Page
+========================= */
+
+.booking-page {
+  padding: 50px 0 80px;
+}
+
+.booking-header {
+  margin-bottom: 35px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.booking-header p {
+  margin-bottom: 5px;
+
+  color: var(--primary-color);
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.booking-header h1 {
+  margin-bottom: 8px;
+
+  color: var(--dark-color);
+
+  font-size: 36px;
+}
+
+.booking-header span {
+  color: var(--muted-color);
+}
+
+.back-to-bus {
+  padding: 10px 15px;
+
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+
+  color: var(--text-color);
+
+  font-size: 13px;
+}
+
+.back-to-bus:hover {
+  border-color: var(--primary-color);
+
+  color: var(--primary-color);
+}
+
+/* =========================
+   Booking Layout
+========================= */
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  align-items: start;
+  gap: 30px;
+}
+
+/* =========================
+   Seat Selection Card
+========================= */
+
+.seat-selection-card {
+  padding: 30px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.seat-card-header {
+  padding-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.seat-card-header h2 {
+  margin-bottom: 4px;
+
+  color: var(--dark-color);
+
+  font-size: 20px;
+}
+
+.seat-card-header p {
+  color: var(--muted-color);
+
+  font-size: 13px;
+}
+
+.seat-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.seat-price strong {
+  color: var(--primary-color);
+
+  font-size: 20px;
+}
+
+.seat-price span {
+  color: var(--muted-color);
+
+  font-size: 11px;
+}
+
+/* =========================
+   Seat Legend
+========================= */
+
+.seat-legend {
+  padding: 22px 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.seat-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: var(--muted-color);
+
+  font-size: 12px;
+}
+
+.legend-seat {
+  width: 18px;
+  height: 18px;
+
+  display: inline-block;
+
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.legend-seat.available {
+  background-color: var(--white-color);
+}
+
+.legend-seat.selected {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.legend-seat.booked {
+  background-color: #d1d5db;
+  border-color: #d1d5db;
+}
+
+/* =========================
+   Bus
+========================= */
+
+.bus-seat-container {
+  width: 330px;
+
+  margin: 35px auto 10px;
+  padding: 25px 20px;
+
+  background-color: #f3f4f6;
+
+  border: 1px solid #d1d5db;
+  border-radius: 35px 35px 20px 20px;
+}
+
+.driver-area {
+  height: 55px;
+
+  margin-bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #e5e7eb;
+
+  border-radius: 12px;
+
+  color: var(--muted-color);
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.bus-seats {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 13px;
+}
+
+/*
+ * Creating a visual aisle:
+ *
+ * The 3rd seat in each row gets extra space
+ * on its left.
+ */
+
+.seat:nth-child(4n + 3) {
+  margin-left: 12px;
+}
+
+/* =========================
+   Seat
+========================= */
+
+.seat {
+  width: 50px;
+  height: 50px;
+
+  justify-self: center;
+
+  background-color: var(--white-color);
+
+  border: 2px solid #d1d5db;
+  border-radius: 9px;
+
+  color: var(--dark-color);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.seat.available:hover {
+  border-color: var(--primary-color);
+
+  transform: translateY(-2px);
+}
+
+.seat.selected {
+  background-color: var(--primary-color);
+
+  border-color: var(--primary-color);
+
+  color: var(--white-color);
+}
+
+.seat.booked {
+  background-color: #d1d5db;
+
+  border-color: #d1d5db;
+
+  color: #6b7280;
+
+  cursor: not-allowed;
+}
+
+/* =========================
+   Booking Summary
+========================= */
+
+.booking-summary {
+  position: sticky;
+  top: 95px;
+
+  padding: 25px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-md);
+}
+
+.booking-summary h2 {
+  margin-bottom: 25px;
+
+  color: var(--dark-color);
+
+  font-size: 20px;
+}
+
+.summary-route {
+  padding-bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.summary-route span {
+  color: var(--muted-color);
+
+  font-size: 12px;
+}
+
+.summary-route strong {
+  color: var(--dark-color);
+
+  font-size: 16px;
+}
+
+.summary-info {
+  padding: 20px 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.summary-info div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.summary-info span {
+  color: var(--muted-color);
+
+  font-size: 12px;
+}
+
+.summary-info strong {
+  max-width: 180px;
+
+  color: var(--dark-color);
+
+  font-size: 12px;
+
+  text-align: right;
+}
+
+/* =========================
+   Selected Seats
+========================= */
+
+.selected-seats-summary {
+  padding: 20px 0;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.selected-seats-summary > span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: var(--muted-color);
+
+  font-size: 12px;
+}
+
+.selected-seat-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.selected-seat-list span {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: var(--primary-light);
+
+  border-radius: 6px;
+
+  color: var(--primary-color);
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.selected-seats-summary p {
+  color: var(--muted-color);
+
+  font-size: 12px;
+}
+
+/* =========================
+   Price Summary
+========================= */
+
+.price-summary {
+  padding: 20px 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.price-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.price-summary span {
+  color: var(--muted-color);
+
+  font-size: 13px;
+}
+
+.price-summary strong {
+  color: var(--dark-color);
+
+  font-size: 13px;
+}
+
+.price-summary .total-row {
+  margin-top: 7px;
+  padding-top: 15px;
+
+  border-top: 1px solid var(--border-color);
+}
+
+.price-summary .total-row span,
+.price-summary .total-row strong {
+  color: var(--dark-color);
+
+  font-size: 17px;
+}
+
+/* =========================
+   Continue
+========================= */
+
+.continue-booking-button {
+  width: 100%;
+
+  padding: 13px;
+
+  background-color: var(--primary-color);
+
+  border: none;
+  border-radius: 8px;
+
+  color: var(--white-color);
+
+  font-weight: 600;
+}
+
+.continue-booking-button:hover:not(:disabled) {
+  background-color: var(--primary-dark);
+}
+
+.continue-booking-button:disabled {
+  background-color: #d1d5db;
+
+  color: #6b7280;
+
+  cursor: not-allowed;
+}
+
+.select-seat-message {
+  margin-top: 10px;
+
+  color: var(--muted-color);
+
+  font-size: 11px;
+
+  text-align: center;
+}
+
+/* =========================
+   Booking Responsive
+========================= */
+
+@media (max-width: 900px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-page {
+    padding: 35px 0 60px;
+  }
+
+  .booking-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .booking-header h1 {
+    font-size: 30px;
+  }
+
+  .seat-selection-card {
+    padding: 20px;
+  }
+
+  .seat-card-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .seat-price {
+    align-items: flex-start;
+  }
+
+  .seat-legend {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .bus-seat-container {
+    width: 100%;
+    padding: 20px 10px;
+  }
+
+  .bus-seats {
+    gap: 8px;
+  }
+
+  .seat {
+    width: 42px;
+    height: 42px;
+  }
+
+  .seat:nth-child(4n + 3) {
+    margin-left: 7px;
+  }
 }
