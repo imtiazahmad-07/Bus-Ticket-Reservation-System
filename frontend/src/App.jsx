@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
 import SearchBuses from "./pages/SearchBuses";
+import BusDetails from "./pages/BusDetails";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
           <Route path="/" element={<Home />} />
 
           <Route path="/search" element={<SearchBuses />} />
+          <Route path="/bus/:id" element={<BusDetails />} />
         </Routes>
       </main>
 

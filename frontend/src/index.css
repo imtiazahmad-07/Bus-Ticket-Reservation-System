@@ -1085,4 +1085,497 @@ img {
     width: 100%;
     text-align: center;
   }
-}     
+}     /* =========================
+   Bus Details Page
+========================= */
+
+.bus-details-page {
+  padding: 40px 0 80px;
+}
+
+/* =========================
+   Breadcrumb
+========================= */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  margin-bottom: 30px;
+
+  color: var(--muted-color);
+  font-size: 13px;
+}
+
+.breadcrumb a:hover {
+  color: var(--primary-color);
+}
+
+/* =========================
+   Details Header
+========================= */
+
+.bus-details-header {
+  margin-bottom: 30px;
+
+  padding: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.details-operator {
+  margin-bottom: 5px;
+
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bus-details-header h1 {
+  margin-bottom: 10px;
+
+  color: var(--dark-color);
+  font-size: 30px;
+}
+
+.details-bus-type {
+  display: inline-block;
+
+  padding: 5px 10px;
+
+  background-color: var(--primary-light);
+
+  border-radius: 6px;
+
+  color: var(--primary-color);
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.details-rating {
+  min-width: 100px;
+
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background-color: #fef3c7;
+
+  border-radius: 8px;
+}
+
+.details-rating strong {
+  color: #92400e;
+}
+
+.details-rating span {
+  color: #92400e;
+  font-size: 11px;
+}
+
+/* =========================
+   Journey
+========================= */
+
+.journey-card {
+  margin-bottom: 25px;
+  padding: 30px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.journey-card h2,
+.details-card h2 {
+  margin-bottom: 25px;
+
+  color: var(--dark-color);
+  font-size: 20px;
+}
+
+.journey-info {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.journey-location {
+  display: flex;
+  flex-direction: column;
+}
+
+.journey-location > span {
+  margin-bottom: 5px;
+
+  color: var(--muted-color);
+  font-size: 12px;
+}
+
+.journey-location strong {
+  color: var(--dark-color);
+  font-size: 24px;
+}
+
+.journey-location p {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.arrival-location {
+  text-align: right;
+}
+
+.journey-middle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.journey-middle > span {
+  color: var(--muted-color);
+  font-size: 12px;
+}
+
+.journey-line {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  color: var(--primary-color);
+}
+
+.journey-line span {
+  font-size: 11px;
+}
+
+.journey-line div {
+  flex: 1;
+
+  height: 1px;
+
+  margin: 0 8px;
+
+  background-color: var(--primary-color);
+}
+
+/* =========================
+   Details Grid
+========================= */
+
+.details-grid {
+  margin-bottom: 25px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.details-card {
+  padding: 30px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* =========================
+   Amenities
+========================= */
+
+.amenities-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.amenity-item {
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background-color: var(--background-color);
+
+  border-radius: 8px;
+
+  color: var(--text-color);
+  font-size: 14px;
+}
+
+.amenity-icon {
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: var(--primary-light);
+
+  border-radius: 50%;
+
+  color: var(--primary-color);
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================
+   Ticket Information
+========================= */
+
+.ticket-info-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-info-list > div {
+  padding: 14px 0;
+
+  display: flex;
+  justify-content: space-between;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ticket-info-list > div:first-child {
+  padding-top: 0;
+}
+
+.ticket-info-list > div:last-child {
+  padding-bottom: 0;
+
+  border-bottom: none;
+}
+
+.ticket-info-list span {
+  color: var(--muted-color);
+  font-size: 14px;
+}
+
+.ticket-info-list strong {
+  color: var(--dark-color);
+}
+
+.available-text {
+  color: var(--success-color) !important;
+}
+
+/* =========================
+   Policies
+========================= */
+
+.policy-card {
+  margin-bottom: 25px;
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.policy-grid strong {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: var(--dark-color);
+}
+
+.policy-grid p {
+  color: var(--muted-color);
+  font-size: 13px;
+}
+
+/* =========================
+   Booking Action
+========================= */
+
+.booking-action {
+  padding: 25px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  background-color: var(--white-color);
+
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-md);
+}
+
+.booking-action > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.booking-action span {
+  color: var(--muted-color);
+  font-size: 12px;
+}
+
+.booking-action strong {
+  color: var(--dark-color);
+  font-size: 24px;
+}
+
+.booking-action small {
+  color: var(--muted-color);
+  font-size: 11px;
+}
+
+.continue-button {
+  padding: 13px 28px;
+
+  background-color: var(--primary-color);
+
+  border-radius: 8px;
+
+  color: var(--white-color);
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: background-color 0.2s ease;
+}
+
+.continue-button:hover {
+  background-color: var(--primary-dark);
+}
+
+/* =========================
+   Not Found
+========================= */
+
+.not-found-page {
+  padding: 100px 0;
+
+  text-align: center;
+}
+
+.not-found-page h1 {
+  margin-bottom: 10px;
+
+  color: var(--dark-color);
+}
+
+.not-found-page p {
+  margin-bottom: 25px;
+
+  color: var(--muted-color);
+}
+
+.back-button {
+  display: inline-block;
+
+  padding: 11px 20px;
+
+  background-color: var(--primary-color);
+
+  border-radius: 7px;
+
+  color: var(--white-color);
+}
+
+/* =========================
+   Details Responsive
+========================= */
+
+@media (max-width: 800px) {
+  .bus-details-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details-rating {
+    align-items: flex-start;
+  }
+
+  .journey-info {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .arrival-location {
+    text-align: left;
+  }
+
+  .journey-middle {
+    align-items: flex-start;
+  }
+
+  .journey-line {
+    width: 150px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-action {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .continue-button {
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .bus-details-page {
+    padding-top: 25px;
+  }
+
+  .bus-details-header,
+  .journey-card,
+  .details-card {
+    padding: 20px;
+  }
+
+  .bus-details-header h1 {
+    font-size: 24px;
+  }
+
+  .journey-location strong {
+    font-size: 21px;
+  }
+
+  .amenities-list {
+    grid-template-columns: 1fr;
+  }
+}
