@@ -1,10 +1,11 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 import company from "../data/company";
 import routes from "../data/routes";
 
 function Home() {
+    const navigate = useNavigate();
   const [searchData, setSearchData] = useState({
     from: "",
     to: "",
@@ -22,10 +23,10 @@ function Home() {
   };
 
   const handleSearch = (event) => {
-    event.preventDefault();
+  event.preventDefault();
 
-    console.log("Search data:", searchData);
-  };
+  navigate("/search");
+};
 
   return (
     <div className="home-page">
